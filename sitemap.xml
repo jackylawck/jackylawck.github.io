@@ -3,19 +3,24 @@
   <!-- Hub & LLM Context -->
   <url>
     <loc>https://jackylawck.github.io/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://jackylawck.github.io/llms.txt</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.85</priority>
   </url>
 
-  <!-- Featured: Zero-License Microsoft 365 Enterprise Demos (Pillar V) -->
+  <!-- Pillar I: Enterprise Automation & Zero-License M365 Workflows -->
   <url>
     <loc>https://jackylawck.github.io/EnterpriseDemo-SpeakUp-Mediation/</loc>
     <lastmod>2026-11-23</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/EnterpriseDemo-CBPA/</loc>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
@@ -49,7 +54,7 @@
     <priority>0.75</priority>
   </url>
 
-  <!-- Pillar I: AI Governance & Decision Support -->
+  <!-- Pillar II: AI Governance, Regulatory Ledgers & Decision Support -->
   <url>
     <loc>https://jackylawck.github.io/Veracity/</loc>
     <lastmod>2026-11-12</lastmod>
@@ -126,7 +131,7 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Pillar II: Zero-Trust Client Tools -->
+  <!-- Pillar III: Zero-Trust & Privacy-by-Design Client Tools -->
   <url>
     <loc>https://jackylawck.github.io/DeepGate-Zero/</loc>
     <lastmod>2026-11-25</lastmod>
@@ -243,14 +248,14 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Pillar III: Organizational Agility & Cognitive Tools -->
+  <!-- Pillar IV: Organizational Agility, P2P & Cognitive Tools -->
   <url>
-    <loc>https://jackylawck.github.io/NatureCompass/</loc>
+    <loc>https://jackylawck.github.io/lawgic/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jackylawck.github.io/lawgic/</loc>
+    <loc>https://jackylawck.github.io/NatureCompass/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.8</priority>
   </url>
@@ -265,12 +270,12 @@
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://jackylawck.github.io/BX-Score-Keeper/</loc>
+    <loc>https://jackylawck.github.io/SocialTag/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jackylawck.github.io/SocialTag/</loc>
+    <loc>https://jackylawck.github.io/BX-Score-Keeper/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.7</priority>
   </url>
@@ -285,7 +290,7 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Pillar IV: Joint Applied Research -->
+  <!-- Pillar V: J.A.R. · Joint Applied Research -->
   <url>
     <loc>https://jackylawck.github.io/JAR-QubitLab/</loc>
     <lastmod>2026-11-12</lastmod>
