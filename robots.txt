@@ -1,6 +1,8 @@
 # Robots & AI Crawler Governance Policy
 # Canonical Hub: https://jackylawck.github.io/
 # Standard: RFC 9309
+# Note: Under RFC 9309, crawlers matching a specific User-agent group ignore the
+# wildcard (*) group; disallow rules are therefore explicitly scoped per group.
 
 # 1. Core Search Engines
 User-agent: Googlebot
@@ -8,13 +10,13 @@ User-agent: Bingbot
 User-agent: Applebot
 User-agent: DuckDuckBot
 Allow: /
-Disallow: /.git/
 Disallow: /.github/
 Disallow: /scripts/
 Disallow: /README.md
+Disallow: /LICENSE
 Disallow: /404.html
 
-# 2. Real-Time AI Search & Retrieval Agents (Grounded Citations)
+# 2. Real-Time AI Search & Retrieval Agents (Grounded Citations / GEO)
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
 User-agent: PerplexityBot
@@ -26,10 +28,10 @@ User-agent: Gemini-Deep-Research
 User-agent: MistralAI-User
 User-agent: meta-externalagent
 Allow: /
-Disallow: /.git/
 Disallow: /.github/
 Disallow: /scripts/
 Disallow: /README.md
+Disallow: /LICENSE
 Disallow: /404.html
 
 # 3. Authorized Foundation Model Ecosystems
@@ -38,10 +40,10 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 User-agent: ClaudeBot
 Allow: /
-Disallow: /.git/
 Disallow: /.github/
 Disallow: /scripts/
 Disallow: /README.md
+Disallow: /LICENSE
 Disallow: /404.html
 
 # 4. Uncontrolled Bulk Scrapers & Data Harvesters
@@ -54,16 +56,17 @@ User-agent: cohere-ai
 User-agent: omgilibot
 User-agent: PetalBot
 User-agent: TurnitinBot
+User-agent: Scrapy
 Disallow: /
 
-# 5. Global Fallback
+# 5. Global Fallback (Permits index.html, llms.txt, sitemap.xml & keybase.txt)
 User-agent: *
 Allow: /
-Disallow: /.git/
 Disallow: /.github/
 Disallow: /scripts/
 Disallow: /README.md
+Disallow: /LICENSE
 Disallow: /404.html
 
-# Machine-Readable Context: https://jackylawck.github.io/llms.txt
+# Machine-Readable Governance Context: https://jackylawck.github.io/llms.txt
 Sitemap: https://jackylawck.github.io/sitemap.xml
