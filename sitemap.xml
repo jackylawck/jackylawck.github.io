@@ -5,7 +5,7 @@
   <!-- Hub & LLM Context -->
   <url>
     <loc>https://jackylawck.github.io/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -55,6 +55,41 @@
     <lastmod>2026-11-20</lastmod>
     <priority>0.75</priority>
   </url>
+  <url>
+    <loc>https://jackylawck.github.io/EnterpriseDemo-ChargeCodeAssistant/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/EnterpriseDemo-eHRPAlign/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/EnterpriseDemo-StaffHandbookRAG/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/EnterpriseDemo-PunchProblemDetector/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/EnterpriseDemo-Site-KPI/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/EnterpriseDemo-Safety-Quiz/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/EnterpriseDemo-OnboardingQuiz/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
 
   <!-- Pillar II: AI Governance, Regulatory Ledgers & Decision Support -->
   <url>
@@ -68,7 +103,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jackylawck.github.io/veil/</loc>
+    <loc>https://jackylawck.github.io/Veil/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.75</priority>
   </url>
@@ -78,7 +113,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jackylawck.github.io/euaiact-faq/</loc>
+    <loc>https://jackylawck.github.io/euAIact-faq/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.75</priority>
   </url>
@@ -88,12 +123,22 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://jackylawck.github.io/PCPD_ai_protection_framework_rag/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://jackylawck.github.io/hk-dpo-ai-governance/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jackylawck.github.io/TalentBridge/</loc>
+    <loc>https://jackylawck.github.io/hk-dpo-ai-governance_rag/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/Talentbridge/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.8</priority>
   </url>
@@ -105,6 +150,21 @@
   <url>
     <loc>https://jackylawck.github.io/AI-Risk-Registry/</loc>
     <lastmod>2026-11-12</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/ai-align/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/hk-employment-ordinance/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/hk-mediator-copilot/</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.75</priority>
   </url>
   <url>
@@ -128,7 +188,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jackylawck.github.io/mgmt-faq/</loc>
+    <loc>https://jackylawck.github.io/Mgmt-faq/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.7</priority>
   </url>
@@ -225,6 +285,31 @@
     <priority>0.75</priority>
   </url>
   <url>
+    <loc>https://jackylawck.github.io/PDF-GO/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/PPDone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/CV-Craft/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/smart-minutes-generator/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/EasyIn/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://jackylawck.github.io/Daily-Off/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.7</priority>
@@ -252,7 +337,7 @@
 
   <!-- Pillar IV: Organizational Agility, P2P & Cognitive Tools -->
   <url>
-    <loc>https://jackylawck.github.io/lawgic/</loc>
+    <loc>https://jackylawck.github.io/Lawgic/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.8</priority>
   </url>
@@ -291,6 +376,11 @@
     <lastmod>2026-11-12</lastmod>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://jackylawck.github.io/EatAndSpin/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
 
   <!-- Pillar V: J.A.R. · Joint Applied Research -->
   <url>
@@ -304,7 +394,7 @@
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://jackylawck.github.io/jar-fusion-core/</loc>
+    <loc>https://jackylawck.github.io/JAR-fusion-core/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.75</priority>
   </url>
