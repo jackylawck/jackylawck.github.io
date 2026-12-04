@@ -20,15 +20,15 @@
 
 ## Overview & Decoupled Architecture | 項目概述與分層管治架構
 
-- **繁體中文：** 本倉庫託管羅子淇的官方個人主頁，集中呈現其在**零額外授權 Microsoft 365 管治參考工作流**、**控制項對齊的代碼即管治（Governance-as-Code）原型**、**零後端純前端工具**及**互動數值模擬沙盒**方面的實踐。全站採用「前後台分層設計（Decoupled Presentation & Indexing）」，恪守零框架依賴、零追蹤與純前端執行的極簡原則。
-- **English:** This repository hosts the official landing hub of Jacky Law, presenting practical reference work across **zero-license Microsoft 365 governance workflows**, **control-mapped Governance-as-Code prototypes**, **zero-backend client-side tools**, and **interactive numerical simulations**. It implements a decoupled presentation and indexing architecture with zero external frameworks, zero telemetry, and pure client-side execution.
+- **繁體中文：** 本倉庫託管羅子淇的官方個人主頁，集中呈現其在**零額外授權 Microsoft 365（`EnterpriseDemo-*`）與 Google Workspace（`OrgDemo-*`）管治參考工作流**、**控制項對齊的代碼即管治（Governance-as-Code）原型**、**零後端純前端工具**及**互動數值模擬沙盒**方面的實踐。全站採用「前後台分層設計（Decoupled Presentation & Indexing）」，恪守零框架依賴、零追蹤與純前端執行的極簡原則。
+- **English:** This repository hosts the official landing hub of Jacky Law, presenting practical reference work across **zero-license Microsoft 365 (`EnterpriseDemo-*`) and Google Workspace (`OrgDemo-*`) governance workflows**, **control-mapped Governance-as-Code prototypes**, **zero-backend client-side tools**, and **interactive numerical simulations**. It implements a decoupled presentation and indexing architecture with zero external frameworks, zero telemetry, and pure client-side execution.
 
 ### Repository Structure | 核心檔案分工
 
-- `index.html`: **Executive Landing Hub (極簡雙語主頁)** - 採用原生 `<details>` 摺疊結構，聚焦 8 項零授權 M365 參考工作流示範、12 項官方認證存證與 8 篇媒體專欄；內嵌 `Schema.org` JSON-LD 結構化資料與嚴格 CSP 防護標頭。
+- `index.html`: **Executive Landing Hub (極簡雙語主頁)** - 採用原生 `<details>` 摺疊結構，聚焦 8 項零授權管治參考工作流示範（6 項 Microsoft 365 企業示範 + 2 項 Google Workspace 機構與學會示範）、12 項官方認證存證與 8 篇媒體專欄；內嵌 `Schema.org` JSON-LD 結構化資料與嚴格 CSP 防護標頭。
 - `css/style.css` & `js/lang.js`: **Zero-Dependency Presentation & i18n (無框架樣式與雙語控制)** - 原生 CSS 變數排版與防閃爍繁英切換模組，支援網址參數（`?lang=en`）、`bfcache` 返回快取及無障礙動效設定。
-- `llms.txt`: **Machine-Readable Governance Documentation (機器可讀管治文檔)** - 參照 IAPP AIGP 透明度原則，為 AI 系統與檢索代理提供結構化雙語履歷、五大支柱清單、BYOK 雲端邊界說明及確定性非 AI 範圍排除聲明（Out-of-Scope Assertions）。
-- `sitemap.xml` & `robots.txt`: **Multi-Node Indexing & Crawler Governance (全網域索引與爬蟲治理)** - 收錄全網域 64 條路徑（涵蓋主頁、`llms.txt` 及 62 個公開專案頁面入口），並依 RFC 9309 區分即時檢索代理與未授權批量訓練爬蟲。
+- `llms.txt`: **Machine-Readable Governance Documentation (機器可讀管治文檔)** - 參照 IAPP AIGP 透明度原則，為 AI 系統與檢索代理提供結構化雙語履歷、五大支柱全數 82 項開源倉庫清單、四層執行期邊界（含 BYOK 雲端邊界說明）及確定性非 AI 範圍排除聲明（Out-of-Scope Assertions）。
+- `sitemap.xml` & `robots.txt`: **Multi-Node Indexing & Crawler Governance (全網域索引與爬蟲治理)** - 收錄全網域 **85 條索引路徑**（涵蓋主頁、`llms.txt` 及 83 個線上展示入口，對應 82 個開源專案倉庫），並依 RFC 9309 區分即時檢索代理與未授權批量訓練爬蟲。
 - `js/magi.js`: **Client-Side Governance Console (本機互動式管治檢視模組)** - 純前端 DevTools 互動檢視與三道防線（The Three Lines Model）概念自檢模組。
 - `keybase.txt`: **Cryptographic Domain Proof (網域所有權密碼學存證)** - Keybase 簽署之網域綁定證明。
 
@@ -36,13 +36,15 @@
 
 ## Five Strategic Pillars Indexed | 全網域索引之五大支柱
 
-| 支柱 (Pillar) | 領域範疇 (Domain) | 核心架構與代表項目 (Reference Frameworks & Prototypes) |
+> *Scope Note: All repositories indexed across this domain are control-mapped reference implementations and educational prototypes; ISO standard references denote technical control alignment only and do not constitute formal organizational certification or legal advice.*
+
+| 支柱 (Pillar) | 領域範疇 (Domain) | 核心架構與代表項目 (Reference Frameworks & Prototypes — 82 Repositories) |
 | :--- | :--- | :--- |
-| **Pillar I** | **Enterprise Automation & Zero-License M365 Workflows**<br>企業自動化與零授權 M365 管治 | 基於標準版 M365 原生工作流、本地端 FAISS 語意檢索與 Python/Streamlit 的零授權參考實作，控制項對齊 ISO 37002、ISO/IEC 27001/27701、HK PDPO、PRC PIPL 及《調解條例》Cap. 620（*SpeakUp-Mediation*, *CBPA*, *DailyStaffAppraisal*, *DOIS*, *NOTAS*, *SiteworksSafetyChecklist*, *TAP*, *ChargeCodeAssistant* 等 15 項示範）。 |
-| **Pillar II** | **AI Governance, Regulatory Ledgers & Decision Support**<br>AI 管治、法規總帳與決策支援 | 控制項對齊 ISO/IEC 42001 附錄 A、EU AI Act、HK PCPD、內地 PIPL 及數字辦指引的法規對照原型、MCP 安全網關、公開檔案存證總帳與勞動力情景試算工具（*Laboris*, *TalentBridge*, *MCD Privacy Audit Gateway*, *The Veracity*, *Veritas* 等）。 |
-| **Pillar III** | **Zero-Trust & Privacy-by-Design Client Tools**<br>零信任純前端工具矩陣 | 零後端執行、嚴格 CSP 與零追蹤之純前端工具（離線工具於本地運算不上傳檔案；直連型 BYOK 連接器採純記憶體密鑰托管並明示官方 API 邊界），涵蓋 BYOK 連接器、影片壓縮、學童默書、播報提詞與本機加密金庫（*DeepGate Zero 零痕深索*, *SlimVid 片纖瘦*, *SpeakFlow 順住講*, *KidsPrepDictate 童温默書*, *PauseWell*, *LeaveWell*, *ScanSign*, *VeriZh* 等）。 |
-| **Pillar IV** | **Organizational Agility, P2P & Cognitive Tools**<br>敏捷互動與認知工具 | 確定性自比計量（Hamilton-Hare 最大餘數法）、純演繹推理（Rust/WASM SMT）與零後端 P2P 團隊破冰沙盒（*Lawgic*, *Nature Compass*, *DISC Assessment*, *Social Tag* 等）。 |
-| **Pillar V** | **J.A.R. · Joint Applied Research**<br>數值模擬與科學探索 | 量子態向量演化、廣義相對論克爾黑洞光線追蹤、托卡馬克核融合及 6-DoF 航天對接互動數值物理沙盒（*JAR QubitLab*, *JAR Black Hole*, *JAR Fusion Core*, *JAR Above Tiangong* 等）。 |
+| **Pillar I**<br>*(18 Repos)* | **Zero-License Enterprise & Organizational Workflows (M365 & Google Workspace)**<br>零授權企業與機構管治工作流 | 涵蓋標準版 **Microsoft 365**（8 項 `EnterpriseDemo-*`）、**Google Workspace**（3 項 `OrgDemo-*`）及本地端 FAISS / Python 原型（7 項），控制項對齊 ISO 37000、ISO 37002、ISO/IEC 27001/27701、防賄條例 Cap. 201、HK PDPO、PRC PIPL 及《調解條例》Cap. 620（*SpeakUp-Mediation*, *CBPA*, *DOIS*, *DailyStaffAppraisal*, *SiteworksSafetyChecklist*, *TAP*, *OrgDemo-SpeakUp-Mediation*, *OrgDemo-CouncilCOI*, *OrgDemo-PeerAppraisal-Mediation*, *ChargeCodeAssistant* 等）。 |
+| **Pillar II**<br>*(20 Repos)* | **AI Governance, Regulatory Ledgers & Decision Support**<br>AI 管治、法規總帳與決策支援 | 控制項對齊 ISO/IEC 42001 附錄 A、EU AI Act、HK PCPD、內地 PIPL 及數字辦指引的法規對照原型、MCP 安全網關、公開檔案存證總帳與勞動力情景試算工具（*The Veracity*, *Veritas*, *The Veil*, *MCD Privacy Audit Gateway*, *PCPD / HK-DPO Sandboxes*, *TalentBridge*, *Laboris*, *TalentScout* 等）。 |
+| **Pillar III**<br>*(27 Repos)* | **Zero-Trust & Privacy-by-Design Client Tools**<br>零信任純前端工具矩陣 | 零後端執行、嚴格 CSP 與零追蹤之純前端工具（離線工具於本地運算不上傳檔案；直連型 BYOK 連接器採純記憶體密鑰托管並明示官方 API 邊界），分為**企業隱私與辦公安全**（13 項：*DeepGate Zero 零痕深索*, *Prompt-Off*, *ClauseDiff*, *ScanSign*, *VeriZh*, *SpeakFlow* 等）及**家庭、教育與個人效率**（14 項：*KidsPrepDictate*, *SlimVid*, *LeaveWell*, *PauseWell* 等）。 |
+| **Pillar IV**<br>*(9 Repos)* | **Organizational Agility, P2P & Cognitive Tools**<br>敏捷互動與認知工具 | 確定性自比計量（Hamilton-Hare 最大餘數法）、純演繹推理（Rust/WASM SMT）與零後端 P2P 團隊破冰沙盒（*Lawgic*, *Nature Compass*, *Spatial & Deductive Reasoning Test*, *DISC Assessment*, *Social Tag*, *BX-Score-Keeper* 等）。 |
+| **Pillar V**<br>*(8 Repos)* | **J.A.R. · Joint Applied Research**<br>數值模擬與科學探索 | 量子態向量演化、廣義相對論克爾黑洞光線追蹤、托卡馬克核融合及 6-DoF 航天對接互動數值物理沙盒（*JAR QubitLab*, *JAR Black Hole*, *JAR Fusion Core*, *JAR Above Tiangong*, *JAR Skybound*, *JarAscent*, *JAR Beyond the Hand*, *Jayblade*）。 |
 
 ---
 
