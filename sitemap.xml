@@ -2,19 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-  <!-- Hub & LLM Context -->
+
+  <!-- Hub & LLM Context (2 URLs) -->
   <url>
     <loc>https://jackylawck.github.io/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://jackylawck.github.io/llms.txt</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.85</priority>
   </url>
 
-  <!-- Pillar I: Enterprise Automation & Zero-License M365 Workflows -->
+  <!-- Pillar I: Zero-License Enterprise & Organizational Workflows (18 URLs) -->
+  <!-- Pillar I-1: Native Microsoft 365 Reference Workflows (8 URLs) -->
   <url>
     <loc>https://jackylawck.github.io/EnterpriseDemo-SpeakUp-Mediation/</loc>
     <lastmod>2026-11-23</lastmod>
@@ -55,6 +57,25 @@
     <lastmod>2026-11-20</lastmod>
     <priority>0.75</priority>
   </url>
+
+  <!-- Pillar I-2: Native Google Workspace Reference Workflows (3 URLs) -->
+  <url>
+    <loc>https://jackylawck.github.io/OrgDemo-SpeakUp-Mediation/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/OrgDemo-CouncilCOI/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/OrgDemo-PeerAppraisal-Mediation/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Pillar I-3: Local Enterprise AI & Operational Prototypes (7 URLs) -->
   <url>
     <loc>https://jackylawck.github.io/EnterpriseDemo-ChargeCodeAssistant/</loc>
     <lastmod>2026-12-03</lastmod>
@@ -91,7 +112,7 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Pillar II: AI Governance, Regulatory Ledgers & Decision Support -->
+  <!-- Pillar II: AI Governance, Regulatory Ledgers & Decision Support (20 URLs) -->
   <url>
     <loc>https://jackylawck.github.io/Veracity/</loc>
     <lastmod>2026-11-12</lastmod>
@@ -158,6 +179,11 @@
     <priority>0.75</priority>
   </url>
   <url>
+    <loc>https://jackylawck.github.io/AskIf/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://jackylawck.github.io/hk-employment-ordinance/</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.75</priority>
@@ -166,11 +192,6 @@
     <loc>https://jackylawck.github.io/hk-mediator-copilot/</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://jackylawck.github.io/AskIf/</loc>
-    <lastmod>2026-11-12</lastmod>
-    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jackylawck.github.io/TalentScout/</loc>
@@ -193,51 +214,22 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Pillar III: Zero-Trust & Privacy-by-Design Client Tools -->
+  <!-- Pillar III: Zero-Trust & Privacy-by-Design Client Tools (28 URLs) -->
+  <!-- Pillar III-1: Enterprise Privacy, Compliance & Office Security Tools (14 URLs) -->
   <url>
     <loc>https://jackylawck.github.io/DeepGate-Zero/</loc>
     <lastmod>2026-11-25</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jackylawck.github.io/SlimVid/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://jackylawck.github.io/KidsPrepDictate/</loc>
-    <lastmod>2026-11-23</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://jackylawck.github.io/SpeakFlow/</loc>
-    <lastmod>2026-11-15</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jackylawck.github.io/SpeakFlow/dual.html</loc>
-    <lastmod>2026-11-15</lastmod>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://jackylawck.github.io/KidsDictate/</loc>
-    <lastmod>2026-11-12</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jackylawck.github.io/KidsWriteTC/</loc>
-    <lastmod>2026-11-12</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jackylawck.github.io/PauseWell/</loc>
-    <lastmod>2026-11-12</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jackylawck.github.io/LeaveWell/</loc>
+    <loc>https://jackylawck.github.io/Prompt-Off/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/ClauseDiff/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jackylawck.github.io/ScanSign/</loc>
@@ -250,22 +242,12 @@
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://jackylawck.github.io/Always-Celebrate/</loc>
+    <loc>https://jackylawck.github.io/ChequeEasy/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://jackylawck.github.io/RailPeace/</loc>
-    <lastmod>2026-11-12</lastmod>
-    <priority>0.75</priority>
-  </url>
-  <url>
-    <loc>https://jackylawck.github.io/ClauseDiff/</loc>
-    <lastmod>2026-11-12</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://jackylawck.github.io/Prompt-Off/</loc>
+    <loc>https://jackylawck.github.io/SmartLeave/</loc>
     <lastmod>2026-11-12</lastmod>
     <priority>0.75</priority>
   </url>
@@ -275,13 +257,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://jackylawck.github.io/ChequeEasy/</loc>
-    <lastmod>2026-11-12</lastmod>
-    <priority>0.75</priority>
+    <loc>https://jackylawck.github.io/SpeakFlow/</loc>
+    <lastmod>2026-11-15</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://jackylawck.github.io/SmartLeave/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <loc>https://jackylawck.github.io/SpeakFlow/dual.html</loc>
+    <lastmod>2026-11-15</lastmod>
     <priority>0.75</priority>
   </url>
   <url>
@@ -295,11 +277,6 @@
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://jackylawck.github.io/CV-Craft/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <priority>0.75</priority>
-  </url>
-  <url>
     <loc>https://jackylawck.github.io/smart-minutes-generator/</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.75</priority>
@@ -308,6 +285,53 @@
     <loc>https://jackylawck.github.io/EasyIn/</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
+  </url>
+
+  <!-- Pillar III-2: Family, Education & Personal Well-being Tools (14 URLs) -->
+  <url>
+    <loc>https://jackylawck.github.io/KidsPrepDictate/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/KidsDictate/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/KidsWriteTC/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/SlimVid/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/LeaveWell/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/PauseWell/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/Always-Celebrate/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/RailPeace/</loc>
+    <lastmod>2026-11-12</lastmod>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/CV-Craft/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://jackylawck.github.io/Daily-Off/</loc>
@@ -335,7 +359,7 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Pillar IV: Organizational Agility, P2P & Cognitive Tools -->
+  <!-- Pillar IV: Organizational Agility, P2P & Cognitive Tools (9 URLs) -->
   <url>
     <loc>https://jackylawck.github.io/Lawgic/</loc>
     <lastmod>2026-11-12</lastmod>
@@ -382,7 +406,7 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- Pillar V: J.A.R. · Joint Applied Research -->
+  <!-- Pillar V: J.A.R. · Joint Applied Research (8 URLs) -->
   <url>
     <loc>https://jackylawck.github.io/JAR-QubitLab/</loc>
     <lastmod>2026-11-12</lastmod>
