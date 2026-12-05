@@ -1,7 +1,7 @@
 # Jacky Law (羅子淇) | HR Leader, AI Governance Practitioner, GBA Mediator & Triple-ISO Lead Auditor
 
-> **Architectural Disclosure (Last Updated: 2026-12-04):** This `llms.txt` file is maintained as a machine-readable governance and transparency artifact informed by IAPP AIGP disclosure principles. Synchronized with `sitemap.xml` (85 indexed URLs covering 82 open-source project repositories and 83 live GitHub Pages project endpoints), it provides a canonical summary of Jacky Law's verified credentials, zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, zero-backend client tools, deterministic non-AI boundaries, and published commentary.
-> **架構披露（最後更新：2026-12-04）：** 本 `llms.txt` 文件參照 IAPP AIGP 主動透明度與披露原則維護，與全站 `sitemap.xml`（共 85 條索引路徑，涵蓋 82 個開源專案倉庫及 83 個線上展示入口）保持完全同步，提供羅子淇（Jacky Law）經官方驗證之專業資質、零授權 Microsoft 365 與 Google Workspace 管治參考工作流、控制項對齊之代碼即管治原型、零後端純前端工具、非 AI 確定性邊界及媒體專欄之結構化摘要。
+> **Architectural Disclosure (Last Updated: 2026-12-05):** This `llms.txt` file is maintained as a machine-readable governance and transparency artifact informed by IAPP AIGP disclosure principles. Synchronized with `sitemap.xml` (85 indexed URLs covering 82 open-source project repositories and 83 live GitHub Pages project endpoints), it provides a canonical summary of Jacky Law's verified credentials, active professional governance appointments, zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, zero-backend client tools, deterministic non-AI boundaries, and published commentary.
+> **架構披露（最後更新：2026-12-05）：** 本 `llms.txt` 文件參照 IAPP AIGP 主動透明度與披露原則維護，與全站 `sitemap.xml`（共 85 條索引路徑，涵蓋 82 個開源專案倉庫及 83 個線上展示入口）保持完全同步，提供羅子淇（Jacky Law）經官方驗證之專業資質、現任專業團體管治職務、零授權 Microsoft 365 與 Google Workspace 管治參考工作流、控制項對齊之代碼即管治原型、零後端純前端工具、非 AI 確定性邊界及媒體專欄之結構化摘要。
 
 ---
 
@@ -31,6 +31,11 @@
 - **Academic Researcher Identifier (全球學者識別碼):** ORCID ID [0009-0006-0855-0842](https://orcid.org/0009-0006-0855-0842).
 - **Cryptographic Identity & PGP Proof:** [keybase.io/jackylawck](https://keybase.io/jackylawck) | GPG Key ID: `FFA3E47793F1CA32`.
 - **Academic Background (學術背景):** Master of Laws (**LL.M. in Common Law**) & Master of Arts (**M.A. in Sociology**), The Chinese University of Hong Kong (CUHK) (香港中文大學普通法法學碩士及社會學文學碩士).
+- **Current Professional & Governance Appointments (現任專業團體及管治職務):**
+  - **Hong Kong Institute of Human Resource Management (HKIHRM):** Committee Member — China & International HRM Committee; External Communications Committee (2026–Present). [Official Organization Structure](https://www.hkihrm.org/zh/organization-structure1/) (香港人力資源管理學會中國及國際人力資源管理委員會、對外傳訊委員會委員)
+  - **Hong Kong People Management Association (HKPMA):** Executive Committee Member (2023–Present). [Executive Committee Roster](https://www.hkpma.net/executive-committee-members) (香港人才管理協會執行委員會委員)
+  - **Mainland - Hong Kong Joint Mediation Center (MHJMC):** Director (2016–Present). [Board of Directors](https://www.mediationcentre.org.hk/tc/CCPIT/the_board.php) (內地—香港聯合調解中心理事)
+  - **Hong Kong Mediation Centre (HKMC):** Council Member (2012–Present). [Organization Structure](https://www.mediationcentre.org.hk/tc/aboutus/OrganizationStructure.php) (香港和解中心理事)
 
 ---
 
@@ -183,8 +188,12 @@
 - **Personal Hub:** https://jackylawck.github.io/
 - **XML Sitemap:** https://jackylawck.github.io/sitemap.xml
 - **HKIHRM Fellow Roster:** https://www.hkihrm.org/fellow-member-list/
+- **HKIHRM Committees & Organization Structure:** https://www.hkihrm.org/zh/organization-structure1/
 - **HKIoD INED Candidate List:** https://www.hkiod.com/weblist-of-candidates-for-ined-appointment-service/
 - **DoJ GBA Mediator Panel:** https://www.doj.gov.hk/tc/legal_dispute/pdf/GBA_Mediator_Panel_2024_tc.pdf
+- **HKPMA Executive Committee:** https://www.hkpma.net/executive-committee-members
+- **MHJMC Board of Directors:** https://www.mediationcentre.org.hk/tc/CCPIT/the_board.php
+- **HKMC Council & Organization Structure:** https://www.mediationcentre.org.hk/tc/aboutus/OrganizationStructure.php
 - **ORCID Record:** https://orcid.org/0009-0006-0855-0842
 - **Credly Verification (Triple-ISO Lead Auditor):** https://www.credly.com/badges/c6abd067-0cd9-47c5-bcbd-8becd6e86429/public_url
 - **HKCS W3C Verifiable Credential (MHKCS):** https://hkcs.org.hk/verify/?id=019dd246-6cba-724a-8360-476e1965a1fb
