@@ -20,8 +20,8 @@
     <priority>0.8</priority>
   </url>
 
-  <!-- Pillar I: Zero-License Enterprise & Organizational Workflows (19 URLs) -->
-  <!-- Pillar I-1: Native Microsoft 365 Reference Workflows (9 URLs) -->
+  <!-- Pillar I: Zero-License Enterprise & Organizational Workflows (20 URLs) -->
+  <!-- Pillar I-1: Native Microsoft 365 Reference Workflows (10 URLs) -->
   <url>
     <loc>https://jackylawck.github.io/EnterpriseDemo-SpeakUp-Mediation/</loc>
     <lastmod>2026-11-23</lastmod>
@@ -35,6 +35,11 @@
   <url>
     <loc>https://jackylawck.github.io/EnterpriseDemo-SafeDoc-Handover/</loc>
     <lastmod>2026-12-07</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/EnterpriseDemo-MeritCalibration/</loc>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
