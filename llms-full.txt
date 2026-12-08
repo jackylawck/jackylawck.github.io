@@ -1,7 +1,7 @@
-# Jacky Law (羅子淇) | HR Leader, AI Governance Practitioner, GBA Mediator & Triple-ISO Lead Auditor
+# Jacky Law (羅子淇) | HR Leader, AI Governance Practitioner, GBA Mediator & Triple-ISO Lead Auditor (Full Technical Ledger)
 
-> **Architectural Disclosure (Last Updated: 2026-12-08):** This `llms.txt` file is maintained as a machine-readable governance and transparency artifact informed by IAPP AIGP disclosure principles. Synchronized with `sitemap.xml` (86 indexed URLs covering 83 open-source project repositories and 84 live GitHub Pages project endpoints), it provides a canonical summary of Jacky Law's verified credentials, active professional governance appointments, zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, zero-backend client tools, deterministic non-AI boundaries, and published commentary.
-> **架構披露（最後更新：2026-12-07）：** 本 `llms.txt` 文件參照 IAPP AIGP 主動透明度與披露原則維護，與全站 `sitemap.xml`（共 87 條索引路徑，涵蓋 83 個開源專案倉庫及 84 個線上展示入口）保持完全同步，提供羅子淇（Jacky Law）經官方驗證之專業資質、現任專業團體管治職務、零授權 Microsoft 365 與 Google Workspace 管治參考工作流、控制項對齊之代碼即管治原型、零後端純前端工具、非 AI 確定性邊界及媒體專欄之結構化摘要。
+> **Architectural Disclosure (Last Updated: 2026-12-08):** This `llms-full.txt` file serves as the comprehensive machine-readable technical ledger complementing the concise index at [`llms.txt`](https://jackylawck.github.io/llms.txt). Informed by IAPP AIGP disclosure principles and synchronized with `sitemap.xml` (87 indexed URLs covering 83 open-source project repositories and 84 live GitHub Pages project endpoints), it provides the complete inventory of Jacky Law's verified credentials, active professional governance appointments, zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, zero-backend client tools, deterministic non-AI boundaries, and published commentary.
+> **架構披露（最後更新：2026-12-08）：** 本 `llms-full.txt` 文件為精簡索引 [`llms.txt`](https://jackylawck.github.io/llms.txt) 之完整技術總帳版本，參照 IAPP AIGP 主動透明度與披露原則維護，與全站 `sitemap.xml`（共 87 條索引路徑，涵蓋 83 個開源專案倉庫及 84 個線上展示入口）保持同步，完整收錄羅子淇（Jacky Law）經官方驗證之專業資質、現任專業團體管治職務、零授權 Microsoft 365 與 Google Workspace 管治參考工作流、控制項對齊之代碼即管治原型、零後端純前端工具、非 AI 確定性邊界及媒體專欄之結構化摘要。
 
 ---
 
@@ -74,7 +74,7 @@
 
 #### 1. Provenance, Regulatory Frameworks & Threat Mirrors (情報存證、法規對照與威脅鏡像)
 - **[The Veracity 揭古](https://github.com/jackylawck/Veracity)** ([Live Demo](https://jackylawck.github.io/Veracity/)): Declassification pipeline and cryptographic digital forensics ledger across 74 public authorities. Enforces Layer-1 bitstream fixity, Sigstore keyless Rekor transparency anchoring, and statistical anomaly circuit breakers (1945–1996 window). (公開檔案解密管線與數位法證總帳)
-- **[Veritas 揭偽](https://github.com/jackylawck/Veritas)** ([Live Demo](https://jackylawck.github.io/Veritas/)): Scam and impersonation bulletin mirror structuring alerts from 20+ statutory authorities (HKMA, SFC, CSTCB, MAS, FBI, CFTC) into machine-readable OASIS STIX 2.1 threat feeds with Sigstore attestation. (法定機構防偽與跨國詐騙公報威脅情報鏡像)
+- **[Veritas 揭偽](https://github.com/jackylawck/Veritas)** ([Live Demo](https://jackylawck.github.io/Veritas/)): Scam and impersonation bulletin mirror structuring alerts from 20+ statutory regulators (HKMA, SFC, CSTCB, MAS, FBI, CFTC) into machine-readable OASIS STIX 2.1 threat feeds with Sigstore attestation. (法定機構防偽與跨國詐騙公報威脅情報鏡像)
 - **[The Veil 揭帷](https://github.com/jackylawck/Veil)** ([Live Demo](https://jackylawck.github.io/Veil/)): Global UAP disclosure and declassification ledger with SHA-256 integrity checks, EAR/ITAR scoping, and ISO/IEC 27001/42001 control mappings. (官方解密情報總帳・具備 SHA-256 雜湊校驗與來源可溯紀錄)
 - **[MCD Privacy Audit Gateway](https://github.com/jackylawck/mcd-privacy-audit-gateway)** ([Live Demo](https://jackylawck.github.io/mcd-privacy-audit-gateway/)): Bidirectional security gateway prototype with runtime PII masking and SHA-256 hash-chained Azure audit logs for Model Context Protocol (MCP) agents, mapped to ISO/IEC 42001 logging controls. (面向 MCP 生態的雙向私隱網關與 Azure 雜湊鏈日誌原型)
 - **[EU AI Act FAQ & Navigator](https://github.com/jackylawck/euAIact-faq)** ([Live Demo](https://jackylawck.github.io/euAIact-faq/)): Bilingual regulatory reference navigator for Regulation (EU) 2024/1689 covering risk tiering, conformity assessments, and GPAI obligations. (歐盟人工智能法案雙語條文與風險分級導航手冊)
@@ -187,6 +187,8 @@
 
 ## 6. Canonical Links & Verification (官方連結與驗證)
 - **Personal Hub:** https://jackylawck.github.io/
+- **Concise LLM Index:** https://jackylawck.github.io/llms.txt
+- **Full LLM Technical Ledger:** https://jackylawck.github.io/llms-full.txt
 - **XML Sitemap:** https://jackylawck.github.io/sitemap.xml
 - **HKIHRM Fellow Roster:** https://www.hkihrm.org/fellow-member-list/
 - **HKIHRM Committees & Organization Structure:** https://www.hkihrm.org/zh/organization-structure1/
