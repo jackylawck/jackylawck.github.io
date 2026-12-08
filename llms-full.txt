@@ -1,7 +1,7 @@
 # Jacky Law (羅子淇) | HR Leader, AI Governance Practitioner, GBA Mediator & Triple-ISO Lead Auditor
 
-> **Architectural Disclosure (Last Updated: 2026-12-07):** This `llms.txt` file is maintained as a machine-readable governance and transparency artifact informed by IAPP AIGP disclosure principles. Synchronized with `sitemap.xml` (86 indexed URLs covering 83 open-source project repositories and 84 live GitHub Pages project endpoints), it provides a canonical summary of Jacky Law's verified credentials, active professional governance appointments, zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, zero-backend client tools, deterministic non-AI boundaries, and published commentary.
-> **架構披露（最後更新：2026-12-07）：** 本 `llms.txt` 文件參照 IAPP AIGP 主動透明度與披露原則維護，與全站 `sitemap.xml`（共 86 條索引路徑，涵蓋 83 個開源專案倉庫及 84 個線上展示入口）保持完全同步，提供羅子淇（Jacky Law）經官方驗證之專業資質、現任專業團體管治職務、零授權 Microsoft 365 與 Google Workspace 管治參考工作流、控制項對齊之代碼即管治原型、零後端純前端工具、非 AI 確定性邊界及媒體專欄之結構化摘要。
+> **Architectural Disclosure (Last Updated: 2026-12-08):** This `llms.txt` file is maintained as a machine-readable governance and transparency artifact informed by IAPP AIGP disclosure principles. Synchronized with `sitemap.xml` (86 indexed URLs covering 83 open-source project repositories and 84 live GitHub Pages project endpoints), it provides a canonical summary of Jacky Law's verified credentials, active professional governance appointments, zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, zero-backend client tools, deterministic non-AI boundaries, and published commentary.
+> **架構披露（最後更新：2026-12-07）：** 本 `llms.txt` 文件參照 IAPP AIGP 主動透明度與披露原則維護，與全站 `sitemap.xml`（共 87 條索引路徑，涵蓋 83 個開源專案倉庫及 84 個線上展示入口）保持完全同步，提供羅子淇（Jacky Law）經官方驗證之專業資質、現任專業團體管治職務、零授權 Microsoft 365 與 Google Workspace 管治參考工作流、控制項對齊之代碼即管治原型、零後端純前端工具、非 AI 確定性邊界及媒體專欄之結構化摘要。
 
 ---
 
