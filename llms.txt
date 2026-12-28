@@ -1,10 +1,10 @@
 # Jacky Law (羅子淇)
 
-> Hong Kong-based HR Leader (`F.I.H.R.M.(HK)`), Corporate Governance Fellow (`FHKIoD`), Part-time Associate Lecturer (`HKMU`), Full Member of HKCS (`MHKCS`, iLEAP Cohort 8), Certified Oracle GenAI Professional, Designated GBA Mediator (DoJ), and Triple-ISO Lead Auditor (`ISO/IEC 42001:2023`, `ISO/IEC 27701:2025`, `ISO/IEC 27001:2022`). Guided by a human-centric and simplicity-driven philosophy (以人為本・大巧不工), he builds zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, and strict-CSP zero-backend client tools across **85 open-source repositories** (**86 live GitHub Pages endpoints**, **89 `sitemap.xml` URLs**). Governance Baseline: **`v2.1.0`** (Last Updated: `2026-12-15`).
+> Hong Kong-based HR Leader (`F.I.H.R.M.(HK)`), Corporate Governance Fellow (`FHKIoD`), Part-time Associate Lecturer (`HKMU`), Full Member of HKCS (`MHKCS`, iLEAP Cohort 8), Certified Oracle GenAI Professional, Designated GBA Mediator (DoJ), and Triple-ISO Lead Auditor (`ISO/IEC 42001:2023`, `ISO/IEC 27701:2025`, `ISO/IEC 27001:2022`). Guided by a human-centric and simplicity-driven philosophy (以人為本・大巧不工), he builds zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, and strict-CSP zero-backend client tools across **86 open-source repositories** (**87 live GitHub Pages endpoints**, **90 `sitemap.xml` URLs**). Governance Baseline: **`v2.1.0`** (Last Updated: `2026-12-28`).
 
 Scope & Governance Assertions:
-- All 85 repositories are control-mapped reference implementations and educational prototypes; standard references denote technical control alignment only and do not constitute formal ISO certification or legal advice.
-- Deterministic non-AI tools and workflows—including all `EnterpriseDemo-*` M365 workflows, all `OrgDemo-*` Google Workspace workflows, *LeadWell*, *NatureCompass*, *Laboris*, *SlimVid*, *SpeakFlow*, *KidsPrepDictate*, *Lawgic*, and *JAR-QubitLab*—contain zero ML/AI models and are formally **Out of Scope** under EU AI Act Art. 3(1) & Recital 12, ISO/IEC 42001:2023, and PRC CAC GenAI rules.
+- All 86 repositories are control-mapped reference implementations and educational prototypes; standard references denote technical control alignment only and do not constitute formal ISO certification or legal advice (Jacky Law holds an LL.M. and is a GBA Mediator, not a practicing lawyer).
+- Deterministic non-AI tools and workflows (74 of 86 repos)—including all M365 `EnterpriseDemo-*` workflows (*AppraisalTracker*, *MeritCalibration*, *SpeakUp-Mediation*, *CBPA*, *SafeDoc-Handover*, etc.), all `OrgDemo-*` Google Workspace workflows, *LeadWell*, *NatureCompass*, *Laboris*, *SlimVid*, *SpeakFlow*, *KidsPrepDictate*, *Lawgic*, and *JAR-QubitLab*—contain zero ML/AI models and are formally **Out of Scope** under EU AI Act Art. 3(1) & Recital 12, ISO/IEC 42001:2023, and PRC CAC GenAI rules.
 - *DeepGate-Zero* enforces RAM-only local custody; **local zero-storage does not equal cloud zero-retention** (prompts transit directly to the user's own DeepSeek API account).
 
 ## Identity, Credentials & Governance Appointments
@@ -27,11 +27,12 @@ Scope & Governance Assertions:
 - [Lifecycle & Change Control](https://raw.githubusercontent.com/jackylawck/jackylawck/main/docs/LIFECYCLE_MANAGEMENT.md): Five-stage release gates, JSON SSOT parity testing, CI security gates, and tiered EOL wind-down with crypto-shredding.
 - [Data Lineage & Retention](https://raw.githubusercontent.com/jackylawck/jackylawck/main/docs/DATA_LINEAGE.md): Authoritative statutory corpora (HKeL, EUR-Lex, PCPD, DPO, PIPL/CAC), deterministic pipelines, and four-tier retention boundaries.
 
-## Pillar I: Zero-License Enterprise & Organizational Workflows (20 Repos)
+## Pillar I: Zero-License Enterprise & Organizational Workflows (21 Repos)
 
 - [EnterpriseDemo-SpeakUp-Mediation](https://jackylawck.github.io/EnterpriseDemo-SpeakUp-Mediation/): Zero-license M365 whistleblowing & Cap. 620 mediation portal with COI HR bypass, broken-inheritance `Boss_Only_Cases` isolation, and `Secure Outputs` redaction (ISO 37002).
 - [EnterpriseDemo-CBPA](https://jackylawck.github.io/EnterpriseDemo-CBPA/): Seven-stage M365 cross-border HK–Mainland performance appraisal state machine with dual-evidence overrides, inline HTML approval, and PDPO/PIPL Art. 5(2) controls.
 - [EnterpriseDemo-SafeDoc-Handover](https://jackylawck.github.io/EnterpriseDemo-SafeDoc-Handover/): Five-state M365 document handover workflow with dual-version audit snapshots, Teams single-link delivery, Point-of-No-Return guards, and idempotent rollback (ISO/IEC 27001 A.5.15/A.8.15).
+- [EnterpriseDemo-AppraisalTracker](https://jackylawck.github.io/EnterpriseDemo-AppraisalTracker/): Zero-license SME concurrent-control appraisal tracker (`Demo-Form-AT01`, `v1.1.1`) pairing a strict-CSP sandbox (`default-src 'none'`), macro-free 5-sheet Excel template, JSON Schema Draft 2020-12 contracts, 3-step state machine, `C01–C03` contradiction gating, 8 data-quality checks, and stage-based SLA cooldowns feeding into *MeritCalibration*.
 - [EnterpriseDemo-MeritCalibration](https://jackylawck.github.io/EnterpriseDemo-MeritCalibration/): Zero-license SME 2D merit calibration reference pairing a zero-egress sandbox (`default-src 'none'`), macro-free Excel template, JSON SSOT (`v1.2.0`), 3-tier small-sample rules, budget neutrality, and CSV injection sanitization.
 - [OrgDemo-SpeakUp-Mediation](https://jackylawck.github.io/OrgDemo-SpeakUp-Mediation/): Zero-license Google Workspace whistleblowing & Cap. 620 mediation engine (Apps Script v2.2) for schools, unions, and NGOs with fail-closed COI vaulting and SHA-256 sealing.
 - [OrgDemo-CouncilCOI](https://jackylawck.github.io/OrgDemo-CouncilCOI/): Zero-license Google Workspace pre-meeting COI gating (Apps Script v3.1) with verified-email checks, recursive Drive API v3 `PRIVATE` isolation, 6-hour ACL drift remediation, and daily SHA-256 hash-chain anchoring.
@@ -71,8 +72,8 @@ Scope & Governance Assertions:
 
 ## Optional
 
-- [Full Technical Ledger (`llms-full.txt`)](https://jackylawck.github.io/llms-full.txt): Complete bilingual inventory of all 85 open-source repositories, independent ISO & AIHR credential links, active appointments, four-tier privacy controls, and 8 media columns.
-- [XML Sitemap (`sitemap.xml`)](https://jackylawck.github.io/sitemap.xml): Canonical index of all 89 live URLs (3 hub/LLM endpoints + 86 GitHub Pages project endpoints).
+- [Full Profile & Portfolio (`llms-full.txt`)](https://jackylawck.github.io/llms-full.txt): Complete bilingual inventory of all 86 open-source repositories, independent ISO & AIHR credential links, active appointments, four-tier privacy controls, and 8 media columns.
+- [XML Sitemap (`sitemap.xml`)](https://jackylawck.github.io/sitemap.xml): Canonical index of all 90 live URLs (3 hub/LLM endpoints + 87 GitHub Pages project endpoints).
 - [Credly Public Badge Wallet](https://www.credly.com/users/chi-kei-jacky-law/badges): Independent verification portal for ISO/IEC 42001:2023, ISO/IEC 27701:2025, ISO/IEC 27001:2022 Lead Auditor and Fellow credentials.
 - [GitHub Profile](https://github.com/jackylawck): Source repositories, signed commits, and portfolio governance baselines.
 - [LinkedIn Profile](https://www.linkedin.com/in/jackylawck): Professional updates and governance commentary.
