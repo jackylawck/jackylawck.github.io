@@ -25,7 +25,7 @@
 
 ### Repository Structure | 核心檔案分工
 
-- `index.html`: **Executive Landing Hub (極簡雙語主頁)** - 採用原生 `<details>` 摺疊結構，聚焦 **9 項**零授權管治參考工作流示範（**7 項 Microsoft 365 企業示範** + **2 項 Google Workspace 機構與學會示範**）、12 項官方認證存證與 8 篇媒體專欄；內嵌 `Schema.org` JSON-LD 結構化資料與嚴格 CSP 防護標頭。
+- `index.html`: **Executive Landing Hub (極簡雙語主頁)** - 採用原生 `<details>` 摺疊結構，聚焦 **10 項**管治參考工作流與分析示範（**8 項 Microsoft 365 與 Power BI 企業示範** + **2 項 Google Workspace 機構與學會示範**）、12 項官方認證存證與 8 篇媒體專欄；內嵌 `Schema.org` JSON-LD 結構化資料與嚴格 CSP 防護標頭。
 - `css/style.css` & `js/lang.js`: **Zero-Dependency Presentation & i18n (無框架樣式與雙語控制)** - 原生 CSS 變數排版與防閃爍繁英切換模組，支援網址參數（`?lang=en`）、`bfcache` 返回快取及無障礙動效設定。
 - `llms.txt`: **Concise LLM Index (精簡機器可讀索引)** - 參照 IAPP AIGP 透明度原則維護（治理基線 **`v2.2.0`**），提供核心資質、六份組合治理基線連結、五大支柱代表專案及精簡版非 AI 範圍排除聲明。
 - `llms-full.txt`: **Full Profile & Portfolio (完整雙語檔案與專案組合)** - 完整收錄五大支柱全數 **87 項開源倉庫**（**75 項確定性非 AI** · **12 項 AI/RAG/OCR/Gateway 受管原型**）、行內執行期分級標籤、現任公職、獨立認證連結、8 篇專欄、四層執行期邊界及 AI 助理引用消歧指引。
