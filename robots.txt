@@ -1,8 +1,14 @@
 # Robots & AI Crawler Governance Policy
 # Canonical Hub: https://jackylawck.github.io/
+# Governance Baseline: v2.2.0 | Last Updated: 2026-12-31
 # Standard: RFC 9309
-# Note: Under RFC 9309, crawlers matching a specific User-agent group ignore the
-# wildcard (*) group; disallow rules are therefore explicitly scoped per group.
+# Notes:
+# - Directives express crawl preferences and rely on crawler compliance;
+#   robots.txt is not a security or access-control boundary.
+# - Under RFC 9309, crawlers matching a specific User-agent group ignore the
+#   wildcard (*) group; rules are therefore explicitly scoped per group.
+# - Path rules are case-sensitive and root-scoped (e.g. /README.md and
+#   /scripts/ apply to the root hub only, not /<repo>/ project sub-sites).
 
 # 1. Core Search Engines
 User-agent: Googlebot
@@ -35,6 +41,8 @@ Disallow: /LICENSE
 Disallow: /404.html
 
 # 3. Authorized Foundation Model Ecosystems
+# Note: Google-Extended and Applebot-Extended generally act as AI-use
+# control tokens alongside Googlebot / Applebot rather than standalone crawlers.
 User-agent: GPTBot
 User-agent: Google-Extended
 User-agent: Applebot-Extended
@@ -59,7 +67,7 @@ User-agent: TurnitinBot
 User-agent: Scrapy
 Disallow: /
 
-# 5. Global Fallback (Permits index.html, llms.txt, sitemap.xml & keybase.txt)
+# 5. Global Fallback (Permits /, llms.txt, llms-full.txt, sitemap.xml, manifest.json & keybase.txt)
 User-agent: *
 Allow: /
 Disallow: /.github/
@@ -69,4 +77,5 @@ Disallow: /LICENSE
 Disallow: /404.html
 
 # Machine-Readable Governance Context: https://jackylawck.github.io/llms.txt
+# Full Profile & Portfolio: https://jackylawck.github.io/llms-full.txt
 Sitemap: https://jackylawck.github.io/sitemap.xml
