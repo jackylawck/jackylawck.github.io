@@ -1,24 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-  <!-- Total: 90 URLs (3 Hub & LLM Context + 87 Live Project Endpoints across 86 Repos) -->
+  <!-- Total: 91 URLs (3 Hub & LLM Context + 88 Live Project Endpoints across 87 Repos) -->
+  <!-- Governance Baseline: v2.2.0 | Last Synced: 2026-12-31 -->
 
   <!-- Hub & LLM Context (3 URLs) -->
   <url>
     <loc>https://jackylawck.github.io/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://jackylawck.github.io/llms.txt</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://jackylawck.github.io/llms-full.txt</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
 
-  <!-- Pillar I: Zero-License Enterprise & Organizational Workflows (21 URLs) -->
-  <!-- Pillar I-1: Native Microsoft 365 Reference Workflows (11 URLs) -->
+  <!-- Pillar I: Zero-License Enterprise & Organizational Workflows (22 URLs) -->
+  <!-- Pillar I-1: Native Microsoft 365 & Power BI Reference Workflows (12 URLs) -->
   <url>
     <loc>https://jackylawck.github.io/EnterpriseDemo-SpeakUp-Mediation/</loc>
     <lastmod>2026-11-23</lastmod>
@@ -38,6 +39,10 @@
   <url>
     <loc>https://jackylawck.github.io/EnterpriseDemo-MeritCalibration/</loc>
     <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://jackylawck.github.io/EnterpriseDemo-TurnoverBI/</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://jackylawck.github.io/EnterpriseDemo-DailyStaffAppraisal/</loc>
